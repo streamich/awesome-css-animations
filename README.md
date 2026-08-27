@@ -11,4 +11,5 @@
 - [Epic spinners](https://epic-spinners.epicmax.co/#/) &mdash; Css only. Easy to use. VueJS integration.
 - [SpinKit](http://tobiasahlin.com/spinkit/) &mdash; loading spinners animated with CSS.
 - [`css-spinner`](https://loading.io/css/) &mdash; pure CSS loaders.
+- [halloween.js](https://github.com/rogulia/halloween.js) &mdash; zero-dependency Halloween screen-corner decorations and ambient page effects for any website.
 
